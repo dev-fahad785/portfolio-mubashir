@@ -1,0 +1,30 @@
+const chatbotSuggestions = [
+  { id: "intro", label: "Who are you?", prompt: "Who are you?" },
+  { id: "role", label: "What is your current role?", prompt: "What is your current role?" },
+  { id: "phone", label: "What is your phone number?", prompt: "What is your phone number?" },
+  { id: "email", label: "What is your email?", prompt: "What is your email?" },
+  { id: "social", label: "Where can I connect with you online?", prompt: "Where can I connect with you online?" },
+  { id: "linkedin", label: "Do you have a LinkedIn profile?", prompt: "Do you have a LinkedIn profile?" },
+  { id: "github", label: "Can I see your GitHub?", prompt: "Can I see your GitHub?" },
+  { id: "skills", label: "What skills do you have?", prompt: "What skills do you have?" },
+  { id: "cv", label: "What are your computer vision skills?", prompt: "What are your computer vision skills?" },
+  { id: "nlp", label: "What are your NLP skills?", prompt: "What are your NLP skills?" },
+  { id: "genai", label: "What GenAI tools have you used?", prompt: "What GenAI tools have you used?" },
+  { id: "experience", label: "Tell me about your experience", prompt: "Tell me about your experience" },
+  { id: "highfive", label: "What did you do at Highfive Electronics?", prompt: "What did you do at Highfive Electronics?" },
+  { id: "dione", label: "What did you do at Dione Technologies?", prompt: "What did you do at Dione Technologies?" },
+  { id: "education", label: "What is your education background?", prompt: "What is your education background?" },
+  { id: "fyp", label: "Tell me about your final year project", prompt: "Tell me about your final year project" },
+  { id: "projects", label: "What projects have you built?", prompt: "What projects have you built?" },
+  { id: "doctor", label: "Tell me about AI Doctor Chatbot", prompt: "Tell me about AI Doctor Chatbot" },
+  { id: "news", label: "Tell me about the n8n news automation project", prompt: "Tell me about the n8n news automation project" },
+  { id: "certifications", label: "Do you have any certifications?", prompt: "Do you have any certifications?" },
+  { id: "languages", label: "Which programming languages do you know?", prompt: "Which programming languages do you know?" },
+  { id: "version-control", label: "How experienced are you with Git?", prompt: "How experienced are you with Git?" },
+  { id: "ai", label: "How have you used AI in projects?", prompt: "How have you used AI in projects?" },
+  { id: "availability", label: "Are you open to new opportunities?", prompt: "Are you open to new opportunities?" },
+  { id: "location", label: "Where are you located?", prompt: "Where are you located?" },
+  { id: "greeting", label: "Hello!", prompt: "Hello" }
+];
+
+export default chatbotSuggestions;
