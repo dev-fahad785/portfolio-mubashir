@@ -8,7 +8,7 @@ import { Calendar } from "lucide-react";
 const DEFAULT_EVENTS = [
   {
     year:"Feb 2026 - Present",
-    title: "AI Researcher",
+    title: "AI Engineer",
     subtitle: "VisionTact",
     description:
       "Designed and developed a real time Voice AI Agent Voice Receptionist capable of handling natural context aware conversations using advanced speech to text LLM reasoning and text to speech pipelines Built an end to end agentic workflow integrating LLMs Groq OpenAI prompt engineering and conversational memory for dynamic human like interactionsEngineered a production grade RAG based chatbot for VisionTact platform enabling accurate company specific responses through vector search embeddings and knowledge base integrationImplemented retrieval pipelines using semantic search Pinecone FAISS to enhance response grounding and reduce hallucinationsOptimized system latency and performance by leveraging low latency inference Groq and efficient backend orchestration with FastAPIDeveloped scalable backend APIs for multimodal AI systems ensuring modularity maintainability and deployment readinessWorked on prompt optimization and LLM fine tuning to improve response relevance coherence and user experience in real world applications",
