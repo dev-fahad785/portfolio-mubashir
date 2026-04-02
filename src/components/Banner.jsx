@@ -48,10 +48,10 @@ const Banner = () => {
                     </div>
                 </div>
 
-                <div className="md:w-1/2 flex justify-center items-center">
+                <div className="md:w-1/2 flex justify-center"> 
                     <div className="flex-shrink-0 w-64 h-64 mt-12 md:w-80 md:h-80 lg:w-96 lg:h-96 border border-black dark:border-white border-opacity-30 rounded-full overflow-hidden">
                         <img
-                            src="https://instagram.fbhv1-1.fna.fbcdn.net/v/t51.82787-19/655870172_18088045346244015_4672351755915395319_n.jpg?efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby44NTMuYzIifQ&_nc_ht=instagram.fbhv1-1.fna.fbcdn.net&_nc_cat=103&_nc_oc=Q6cZ2gE0g-9ylzSBpDCEDeUtQ1WuDp83Fm_LhLA7dZcw8o8OJDcfzYuVKLv9gHKQBJYzz1o&_nc_ohc=VcF-mWY3HSwQ7kNvwEFBkWY&_nc_gid=auZVlH9H4pcuz-1MvilnMg&edm=APoiHPcBAAAA&ccb=7-5&oh=00_Af0oeUFHuwOZdnfac8Q0LOtFgiameXljFGtmcGNF2gbBig&oe=69D31E7C&_nc_sid=22de04"
+                            src="/images/me-1.jpg"
                             alt="Mubashar Ali"
                             className="object-cover w-full h-full object-top  rounded-full"
                         />
